@@ -20,8 +20,7 @@ S.E.R.A. is a Python-based behavioral simulation engine. It replaces human targe
    ```
 ### 2. Install Dependencies:
 ```bash
-   textblob==0.17.1
-nltk==3.8.1
+   requirements.txt
    ```
 ## 3. Run the engine:
 ```bash
